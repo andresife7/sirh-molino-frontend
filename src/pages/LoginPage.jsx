@@ -1,8 +1,8 @@
 // src/pages/LoginPage.jsx
 import React, { useState, useContext } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate,  Link} from 'react-router-dom';
 import AuthContext from '../context/AuthContext';
-import { TextField, Button, Container, Typography, Box, Alert } from '@mui/material';
+import { TextField, Button, Container, Typography, Box, Alert, Grid } from '@mui/material';
 
 const LoginPage = () => {
     const [email, setEmail] = useState('');
@@ -69,6 +69,14 @@ const LoginPage = () => {
                     >
                         Iniciar Sesión
                     </Button>
+                    {/* --- 3. AÑADIR EL ENLACE --- */}
+                    <Grid container>
+                        <Grid item>
+                            <Link to="/forgot-password" variant="body2">
+                                ¿Olvidaste tu contraseña?
+                            </Link>
+                        </Grid>
+                    </Grid>
                 </Box>
             </Box>
         </Container>
